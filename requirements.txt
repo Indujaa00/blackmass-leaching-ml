@@ -1,0 +1,11 @@
+# Tested with Python 3.12 (3.11+ required)
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+openpyxl>=3.1
+pymc>=5.10          # tested 6.4
+arviz>=1.0          # tested 1.3 (new xarray DataTree API)
+plotly>=5.18
+streamlit>=1.50     # uses width="stretch"
+matplotlib>=3.8
+reportlab>=4.0
